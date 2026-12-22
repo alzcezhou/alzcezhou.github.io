@@ -28,7 +28,8 @@ alzcezhou.github.io/
 │   └── workflows/
 │       └── deploy.yml            # GitHub Actions → GitHub Pages
 ├── public/
-│   ├── favicon.svg               # SVG favicon (rosette pattern)
+│   ├── favicon.png               # PNG favicon + apple-touch-icon (rosette)
+│   ├── favicon.svg               # SVG rosette (menu logo)
 │   └── images/                   # Static images (create when adding images)
 │       └── <slug>/               # e.g. images/haven/, images/eifu-marketing-site/
 ├── src/
