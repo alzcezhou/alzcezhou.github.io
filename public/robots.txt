@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alzcezhou.github.io/sitemap.xml
